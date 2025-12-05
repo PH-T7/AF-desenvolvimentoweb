@@ -1,0 +1,36 @@
+<h2>Extrato Financeiro</h2>
+
+<div class="container">
+  @if (listaTransacoes.length === 0) {
+  <p>Nenhuma transação encontrada.</p>
+  } @else {
+
+  <table>
+    <thead>
+      <tr>
+        <th>Descrição</th>
+        <th>Categoria</th>
+        <th>Valor</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (item of listaTransacoes; track item._id) {
+      <tr [class]="item.tipo">
+        <td>{{ item.descricao }}</td>
+        <td>{{ item.categoria }}</td>
+
+        <td>{{ item.valor | currency:'BRL' }}</td>
+
+        <td>
+          <button (click)="remover(item._id!)">Apagar</button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+  }
+
+  <br />
+  <a routerLink="/cadastro">Nova Transação</a>
+</div>

@@ -1,0 +1,21 @@
+<h2>Nova Transação</h2>
+
+<div class="form-container">
+  <input type="text" [(ngModel)]="descricao" placeholder="Descrição (ex: Salário)" />
+
+  <input type="number" [(ngModel)]="valor" placeholder="Valor (ex: 100)" />
+
+  <input type="text" [(ngModel)]="categoria" placeholder="Categoria (ex: Lazer)" />
+
+  <select [(ngModel)]="tipo">
+    <option value="receita">Receita (Entrada)</option>
+    <option value="despesa">Despesa (Saída)</option>
+  </select>
+
+  <br /><br />
+
+  <button (click)="salvar()">Salvar Transação</button>
+
+  <br /><br />
+  <a routerLink="/lista">Ver Extrato</a>
+</div>

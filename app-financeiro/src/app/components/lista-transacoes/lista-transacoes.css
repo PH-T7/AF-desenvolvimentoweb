@@ -1,0 +1,22 @@
+/* Cor para Receitas (Entradas) */
+.receita td {
+  color: green;
+  font-weight: bold;
+}
+
+/* Cor para Despesas (Saídas) */
+.despesa td {
+  color: red;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border-bottom: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
